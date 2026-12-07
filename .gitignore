@@ -1,0 +1,35 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode and tools
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.cache/
+build/
+dist/
+
+# Local data, archives and evaluation artifacts
+backups/
+*.dump
+*.dump.partial
+docs/raw/
+docs/testing/
+md_export/
+spbstu_pdf/
+spbstu_rag.jsonl
+chunks.json
+chunks_*.json
+downloads_corpus*.jsonl
+*.log
+
+# Local development
+tests/
+.vscode/
+.DS_Store
