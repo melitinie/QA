@@ -1,0 +1,10 @@
+{
+  "questions": 100,
+  "sources": "spbstu_rag.jsonl: official HTTPS only; exact normalized text match",
+  "public_chunks": 2529,
+  "public_urls": 96,
+  "top_k": 3,
+  "hybrid_alpha": 0.8,
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "sha256": "63410313046ba675e12a9fe03f7c3a9e5db26f68682113208400ad3fac0cc665"
+}
