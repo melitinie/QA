@@ -1,0 +1,8 @@
+{
+  "name": "university-rag-netlify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "corpus:migration": "python3 scripts/build_corpus_migration.py"
+  }
+}
