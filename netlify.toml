@@ -1,0 +1,8 @@
+# This repository is a Python (FastAPI) RAG service. Netlify cannot run the
+# Python backend, so only the static chat UI in src/static is published.
+# The build copies it into the same layout FastAPI serves:
+#   /              -> src/static/index.html
+#   /static/*      -> src/static/* (styles.css, app.js)
+[build]
+  command = "rm -rf dist && mkdir -p dist/static && cp src/static/*.html src/static/*.css src/static/*.js dist/static/ && cp src/static/index.html dist/index.html"
+  publish = "dist"
